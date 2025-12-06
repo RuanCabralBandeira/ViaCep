@@ -1,16 +1,53 @@
-# NOMECLATURA (CASE):
-1. `JAVA`
-Apenas uma classe por arquivo. E o nome da classe é o mesmo nome do arquivo, em [PascalCase]. Ex: Arquivo `Usuario`.java, classe `Usuario`.
+Projeto ViaCep e Ferramentas de Produtividade
+Esta é uma aplicação móvel desenvolvida com React Native e Expo que reúne diversas utilidades em uma interface simples. O projeto demonstra a integração com APIs externas, gerenciamento de estado e navegação entre telas, incluindo funcionalidades como busca de endereço, timer de produtividade e lista de tarefas.
 
-2. `Python`
-Posso ter várias classes dentro de um arquivo.E o nome do arquivo não precisa ser o nome da classe. Ex: Arquivo `veiculo.py`, classe `Carro`, `Veiculo`, `Caminhao`.
-snake_case, nome_do_usuario.
+✨ Funcionalidades
+Consulta de CEP: Módulo dedicado à busca de endereços consumindo a API do ViaCep.
 
-3. JSX -> Javascript + XML
-Uma function tem o case [dadosUsuarios][cammelCase].
-Quando você tem uma function que também é um componente, você irá utilizar o [Login][PascalCase] e por boas práticas, o nome do arquivo será o mesmo nome do componente mas utilizando o padrão snake_case.
+Timer Pomodoro: Um temporizador completo com opções para "Foco", "Pausa Curta" e "Pausa Longa", incluindo controles para iniciar, pausar e reiniciar o tempo, além de reprodução de áudio.
 
-snake_case => dados_usuarios
-cammelCase => dadosUsuarios
-PascalCase => DadosUsuarios
-kebab-case => dados-usuarios
+Gerenciador de Tarefas: Funcionalidade para listar e adicionar novas tarefas, permitindo a organização do dia a dia.
+
+Navegação: Uso do Expo Router para gerenciar o fluxo entre a tela inicial e as ferramentas.
+
+🚀 Tecnologias Utilizadas
+React Native
+
+Expo Framework
+
+Expo Router (File-based routing)
+
+JavaScript / JSX
+
+CSS (StyleSheet) para estilização
+
+⚙️ Como Executar
+Clone o repositório:
+
+Bash
+
+git clone https://github.com/ruancabralbandeira/viacep.git
+Navegue até a pasta do projeto:
+
+Bash
+
+cd viacep
+Instale as dependências:
+
+Bash
+
+npm install
+Execute a aplicação:
+
+Bash
+
+npx expo start
+Abra no seu dispositivo:
+
+Baixe o aplicativo Expo Go no seu celular (Android ou iOS).
+
+Escaneie o QR Code exibido no terminal.
+
+Ou pressione w no terminal para abrir no navegador web (se compatível).
+
+Nota: Certifique-se de ter o Node.js instalado em sua máquina para rodar os comandos acima.
